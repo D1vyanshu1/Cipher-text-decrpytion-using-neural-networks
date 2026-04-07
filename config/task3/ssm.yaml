@@ -1,0 +1,53 @@
+# config/task3/task3.yaml
+
+# ── Data ──────────────────────────────────────────────────────────
+data:
+  plain_path      : "data/plain.txt"
+  cipher_dir      : "data"
+  noise_levels    : [1, 2, 3, 4]
+
+# ── Decryption Model (LSTM) ───────────────────────────────────────
+decryption:
+  model_type        : "lstm"
+  cipher_vocab_dir  : "config/vocabs"
+  cipher_vocab_size : 103
+  plain_vocab_size  : 55
+  embedding_dim     : 256
+  hidden_dim        : 512
+  num_layers        : 3
+  dropout           : 0.3
+  max_len           : 150
+  repo_id           : "D1vyanshu1/inlp-a3-lstm"
+  model_filename    : "best_model_lstm.pt"
+
+# ── SSM Model ─────────────────────────────────────────────────────
+ssm:
+  vocab_save_path : "config/vocabs/word_vocab_v5.json"
+  vocab_size      : 13934
+  d_model         : 256
+  d_state         : 64
+  num_layers      : 4
+  dropout         : 0.2
+  repo_id         : "D1vyanshu1/inlp-a3-ssm"
+  model_filename  : "best_model_ssm.pt"
+
+# ── BiLSTM Model ──────────────────────────────────────────────────
+bilstm:
+  vocab_save_path : "config/vocabs/word_vocab_v5.json"
+  vocab_size      : 13935
+  embedding_dim   : 256
+  hidden_dim      : 256
+  num_layers      : 2
+  dropout         : 0.5
+  repo_id         : "D1vyanshu1/inlp-a3-bilstm"
+  model_filename  : "best_model_bilstm.pt"
+
+# ── Pipeline ──────────────────────────────────────────────────────
+pipeline:
+  confidence_threshold : 0.3   # words below this confidence get corrected
+  max_corrections      : 10     # max words to correct per sentence
+
+# ── Output ────────────────────────────────────────────────────────
+output:
+  results_dir : "outputs/results"
+  plots_dir   : "outputs/plots"

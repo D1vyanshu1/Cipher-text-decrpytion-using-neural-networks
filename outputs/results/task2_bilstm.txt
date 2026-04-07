@@ -1,0 +1,33 @@
+============================================================
+BiLSTM - MLM TEST RESULTS
+============================================================
+Test Loss       : 5.6661
+Test Perplexity : 288.91
+
+SAMPLE PREDICTIONS
+============================================================
+[1]
+  INPUT  : personally <MASK> meant a great deal while <MASK> are <MASK> gaining most <MASK> the attention
+  PRED   : what he as a <UNK> <UNK> the they there the as one of the <UNK>
+  TARGET : <PAD> it <PAD> <PAD> <PAD> <PAD> <PAD> <UNK> <PAD> still <PAD> <PAD> of <PAD> <PAD>
+
+[2]
+  INPUT  : the track green <MASK> are starting to go a bit and jimmy <UNK> has several
+  PRED   : the <UNK> <UNK> who and going to take a <UNK> of <UNK> it and <UNK>
+  TARGET : <PAD> <PAD> <PAD> horses <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD>
+
+[3]
+  INPUT  : can really make <MASK> to experience <MASK> it <MASK> not necessary <MASK> a people to
+  PRED   : we must not him his this and this is not not to the way to
+  TARGET : <PAD> <PAD> <PAD> it <PAD> <PAD> them <PAD> is <PAD> <PAD> for <PAD> <PAD> <PAD>
+
+[4]
+  INPUT  : actively aware of what is <MASK> to it yet his editors did not abandon their
+  PRED   : most one of it and <UNK> to do that the <UNK> would not as the
+  TARGET : <PAD> <PAD> <PAD> <PAD> <PAD> happening <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD>
+
+[5]
+  INPUT  : <MASK> story value per cent of the irish vote and per cent of <MASK> negro
+  PRED   : the the in per one of the united <UNK> in per one of the per
+  TARGET : of <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> <PAD> the <PAD>
+

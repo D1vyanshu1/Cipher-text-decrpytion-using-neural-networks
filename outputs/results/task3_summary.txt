@@ -1,0 +1,91 @@
+======================================================================
+TASK 3 — RESULTS SUMMARY
+======================================================================
+
+
+cipher_01
+--------------------------------------------------
+
+  lstm_only:
+    char_accuracy            : 74.8980
+    word_accuracy            : 48.0463
+    levenshtein_distance     : 26.9758
+    bleu                     : 0.1733
+    rouge1                   : 0.5302
+    rouge2                   : 0.2618
+    rougeL                   : 0.5301
+
+  lstm_bilstm:
+    char_accuracy            : 65.0613
+    word_accuracy            : 51.4506
+    levenshtein_distance     : 35.3952
+    bleu                     : 0.2754
+    rouge1                   : 0.6050
+    rouge2                   : 0.4151
+    rougeL                   : 0.6032
+
+
+cipher_02
+--------------------------------------------------
+
+  lstm_only:
+    char_accuracy            : 66.7783
+    word_accuracy            : 33.6301
+    levenshtein_distance     : 35.6352
+    bleu                     : 0.0723
+    rouge1                   : 0.3832
+    rouge2                   : 0.1177
+    rougeL                   : 0.3829
+
+  lstm_bilstm:
+    char_accuracy            : 56.7780
+    word_accuracy            : 42.3345
+    levenshtein_distance     : 43.8982
+    bleu                     : 0.1735
+    rouge1                   : 0.5093
+    rouge2                   : 0.2912
+    rougeL                   : 0.5062
+
+
+cipher_03
+--------------------------------------------------
+
+  lstm_only:
+    char_accuracy            : 59.8341
+    word_accuracy            : 25.0392
+    levenshtein_distance     : 43.0000
+    bleu                     : 0.0464
+    rouge1                   : 0.2964
+    rouge2                   : 0.0599
+    rougeL                   : 0.2958
+
+  lstm_bilstm:
+    char_accuracy            : 49.7673
+    word_accuracy            : 34.7385
+    levenshtein_distance     : 51.2488
+    bleu                     : 0.1118
+    rouge1                   : 0.4295
+    rouge2                   : 0.2073
+    rougeL                   : 0.4249
+
+
+cipher_04
+--------------------------------------------------
+
+  lstm_only:
+    char_accuracy            : 54.0968
+    word_accuracy            : 19.8520
+    levenshtein_distance     : 49.0725
+    bleu                     : 0.0365
+    rouge1                   : 0.2449
+    rouge2                   : 0.0348
+    rougeL                   : 0.2443
+
+  lstm_bilstm:
+    char_accuracy            : 44.8002
+    word_accuracy            : 29.5363
+    levenshtein_distance     : 56.6833
+    bleu                     : 0.0818
+    rouge1                   : 0.3767
+    rouge2                   : 0.1568
+    rougeL                   : 0.3707

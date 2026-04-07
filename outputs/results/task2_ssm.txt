@@ -1,0 +1,34 @@
+============================================================
+SSM - NWP TEST RESULTS
+============================================================
+Test Loss       : 5.6885
+Test Perplexity : 295.44
+============================================================
+
+SAMPLE PREDICTIONS
+============================================================
+[1]
+  INPUT  : have a chance to battle for the pennant in obviously if this club is going
+  PRED   : been <UNK> to be the the <UNK> but the the the is is not to
+  TARGET : a chance to battle for the pennant in obviously if this club is going to
+
+[2]
+  INPUT  : major obstacle in the development of <UNK> processes estimated production costs of radiation energy from
+  PRED   : denominations to the <UNK> of the and and that of and the doses and the
+  TARGET : obstacle in the development of <UNK> processes estimated production costs of radiation energy from machine
+
+[3]
+  INPUT  : in the <UNK> elections than might have otherwise taken place a second major point of
+  PRED   : the <UNK> of the the have been be the in <UNK> step factor of the
+  TARGET : the <UNK> elections than might have otherwise taken place a second major point of this
+
+[4]
+  INPUT  : boys eye again the great <UNK> house which built on one of the many acres
+  PRED   : and on and <UNK> <UNK> of of was the the of the <UNK> <UNK> of
+  TARGET : eye again the great <UNK> house which built on one of the many acres of
+
+[5]
+  INPUT  : out of you youve leaned over backward to keep your hands off but <UNK> youve
+  PRED   : of the can got on the and the the feet on the he the got
+  TARGET : of you youve leaned over backward to keep your hands off but <UNK> youve wanted
+

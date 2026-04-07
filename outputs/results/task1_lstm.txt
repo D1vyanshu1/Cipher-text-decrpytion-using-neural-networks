@@ -1,0 +1,510 @@
+============================================================
+METRICS
+============================================================
+Char Accuracy       : 95.0689%
+Word Accuracy       : 86.3348%
+Levenshtein Distance: 4.3072
+============================================================
+
+SAMPLE PREDICTIONS (first 100)
+============================================================
+[1]
+  TARGET : Personally it meant a great deal
+  PRED   : Personally it meant a great deal
+  MATCH  : ✓
+
+[2]
+  TARGET : While yearolds are still gaining most of the attention at the track green horses are starting to go a bit and Jimmy Cruise has several that can really
+  PRED   : While yearolds are still gaining most of the attention at the track green horses are starting to go a bit and Cimmy Cruise has ierersl that asn beaild
+  MATCH  : ✗
+
+[3]
+  TARGET : To experience them it is not necessary for a people to be actively aware of what is happening to it
+  PRED   : To experience them it is not necessary for a people to be actively aware of what is cavpening to it
+  MATCH  : ✗
+
+[4]
+  TARGET : Yet his editors did not abandon their sense of story value
+  PRED   : Yet his editors did not abandon their sense of story value
+  MATCH  : ✓
+
+[5]
+  TARGET : per cent of the Irish vote and per cent of the Negro vote
+  PRED   : per cent of the Irish vote and per cent of the Nehro iete
+  MATCH  : ✗
+
+[6]
+  TARGET : It did not care what sort of person prowled its woods plucked at its bark or stripped the berries from its bushes
+  PRED   : It did not care what sort of person prowled its woods plucked at its bark or stripped the berries from its sesher
+  MATCH  : ✗
+
+[7]
+  TARGET : Everyone had heard of the American contractor who had spurned an escort
+  PRED   : Everyone had heard of the American contractor who had spurned an escort
+  MATCH  : ✓
+
+[8]
+  TARGET : Hillman had ordered him not to leave the far bank
+  PRED   : Hillman had ordered him not to leave the far bank
+  MATCH  : ✓
+
+[9]
+  TARGET : A portable electric heater is advisable for shelters in cold climates
+  PRED   : A portable electric heater is advisable for shelters in cold climates
+  MATCH  : ✓
+
+[10]
+  TARGET : The Gross group had been formed for the express purpose of advising the Secretary General
+  PRED   : The Gross group had been formed for the express purpose of advising the Secretary General
+  MATCH  : ✓
+
+[11]
+  TARGET : The Poetics in affirming that all human arts are modes of imitation gives a more serious role to artistic mimesis than did Plato
+  PRED   : The Poetics in affirming that all human arts are modes of imitation gives a more serious role to artistic mimesis than dia Mlato
+  MATCH  : ✗
+
+[12]
+  TARGET : Youre crazy Wally said thickly
+  PRED   : Youre crazy Wally said thickly
+  MATCH  : ✓
+
+[13]
+  TARGET : Marty smiled at Squire pleasantly and said There was a cab waiting for me here
+  PRED   : Marty smiled at Squire pleasantly and said There was a cab waiting for me here
+  MATCH  : ✓
+
+[14]
+  TARGET : Stanley had filled out the return and because when he was finished it was close to the lunch hour he had politely asked Kitti to join him never expect
+  PRED   : Stanley had filled out the return and because when he was finished it was close to the lunch hour he had iolitesy asded Iitti to lorn ham aerei aenent
+  MATCH  : ✗
+
+[15]
+  TARGET : Callas devotees will have good reason to do their customary cart wheels over a new and complete stereo version of the Bellini opera
+  PRED   : Callas devotees will have good reason to do their customary cart wheels over a new and complete stereo lersion of the Bellini onera
+  MATCH  : ✗
+
+[16]
+  TARGET : It is but soso
+  PRED   : It is but soso
+  MATCH  : ✓
+
+[17]
+  TARGET : And to keep athletes stomachs from getting jumpy under physical duress he bans all highly flavored condiments
+  PRED   : And to keep athletes stomachs from getting jumpy under physical duress he bans all highly flavored condiments
+  MATCH  : ✓
+
+[18]
+  TARGET : I felt that he looked at me coldly and appraisingly and seemed to be uncertain what his attitude towards me should be but he did not say one word whic
+  PRED   : I felt that he looked at me coldly and appraisingly and seemed to be uncertain what his attitude towards oe thould ba mut he dit rot sty woe aorl theh
+  MATCH  : ✗
+
+[19]
+  TARGET : It can manifest itself before discharge from service or it can come out years later
+  PRED   : It can manifest itself before discharge from service or it can come out years later
+  MATCH  : ✓
+
+[20]
+  TARGET : Shorter booking but still a booking
+  PRED   : Shorter booking but still a booking
+  MATCH  : ✓
+
+[21]
+  TARGET : Maybe to have supper
+  PRED   : Maybe to have supper
+  MATCH  : ✓
+
+[22]
+  TARGET : and now therefore do I John A Notte Jr governor of the State of Rhode Island and Providence Plantations proclaim the week of april th to may th as Rho
+  PRED   : and now therefore do I John A Notte Jr governor of the State of Rhode Island and Arooidence Plantations proclaim the weee of aprin th to aao ah aa Aan
+  MATCH  : ✗
+
+[23]
+  TARGET : Out of water brick and tile they have made far more than just a bridge
+  PRED   : Out of water brick and tile they have made far more than sust a bridie
+  MATCH  : ✗
+
+[24]
+  TARGET : Thayer folded it up and offered a drink
+  PRED   : Thayer folded it up and offered a drink
+  MATCH  : ✓
+
+[25]
+  TARGET : Even Harriet could boldly write I know not how it is
+  PRED   : Even Harriet could boldly write I know not how it is
+  MATCH  : ✓
+
+[26]
+  TARGET : While women had always attended ball games in small numbers it was the part of a dead game sport in the early years of the twentieth century to be tak
+  PRED   : While women had always attended ball games in small numbers it was the part of a dead game sport in the oaric hearr of the tleltinte oftrrty to ae aie
+  MATCH  : ✗
+
+[27]
+  TARGET : In a letter to the American Friends Service Dr Schweitzer wrote
+  PRED   : In a letter to the American Friends Service Dr Schweitzer wrote
+  MATCH  : ✓
+
+[28]
+  TARGET : A Junior who won two or more wins in the Open Class was eligible
+  PRED   : A Junior who won two or more wins in the Lhen Class was auevible
+  MATCH  : ✗
+
+[29]
+  TARGET : If the case is thus determined by us to be domestic the court has no jurisdiction
+  PRED   : If the case is thus determined by us to be domestic the court has no burisdiction
+  MATCH  : ✗
+
+[30]
+  TARGET : Of particular meaning to the Charles MacWhorter family SW th Ter will be the Family Dedication Service planned for am Sunday at First Christian Church
+  PRED   : Of particular meaning to the Charles MacWhorter family SW th Ter will be the Family Dedication Serlice planned for am Sundry so Eimst Chrlstion Chnmuh
+  MATCH  : ✗
+
+[31]
+  TARGET : I followed it looking at the brilliant colors on its tubular back the colors clear and sharp and perfect in orange and green and brown diamonds the si
+  PRED   : I followed it looking at the brilliant colors on its tubular back the colors clear and shard and perlect in orange and treen and froan teahonds the si
+  MATCH  : ✗
+
+[32]
+  TARGET : He not only knew soldiering but mathematics history and literature as well
+  PRED   : He not only knew soldiering but mathematics history and literature as well
+  MATCH  : ✓
+
+[33]
+  TARGET : It is a view which even a minimal effort at observation would immediately contradict
+  PRED   : It is a tiew which even a ginimal effort at observation would immediately contradict
+  MATCH  : ✗
+
+[34]
+  TARGET : Anything is possible when anarchy has the upper hand
+  PRED   : Anything is possible when anarchy has the upper hand
+  MATCH  : ✓
+
+[35]
+  TARGET : The joint investigations of linguistics and psychiatry have established in point of fact that no matter what the subject of conversation is or what wo
+  PRED   : The joint investigations of linguistics and psychiatry have establisted in aoint of hact that no latter inat the sundect of contersation is or what to
+  MATCH  : ✗
+
+[36]
+  TARGET : It says water works but there is a policeman on duty too
+  PRED   : It says water works but there is a policeman on duty too
+  MATCH  : ✓
+
+[37]
+  TARGET : With difficulty Hudson persuaded him to rejoin the ship and they sailed from Iceland
+  PRED   : With difficulty Hudson persuaded him to recoin the ship and they sailed from Iceland
+  MATCH  : ✗
+
+[38]
+  TARGET : to the editor of the Inquirer
+  PRED   : to the editor of the Inquirer
+  MATCH  : ✓
+
+[39]
+  TARGET : A rifle cracked
+  PRED   : A rifle cracked
+  MATCH  : ✓
+
+[40]
+  TARGET : What
+  PRED   : What
+  MATCH  : ✓
+
+[41]
+  TARGET : If the manner of his passing moves the nations to act in the spirit of his dedication the sore issues that plague the world can yet be resolved with r
+  PRED   : If the manner of his passing moves the nations to act in the spirit of his wedication the sore issoes that plawie ahe worea han hef ae weseiled with b
+  MATCH  : ✗
+
+[42]
+  TARGET : Lacking the respected and effective institutions that consensus helps provide minority parties such as the PDI in and the progressive Istiqlal faction
+  PRED   : Lacking the respected and effective institutions that consensls heles proaled biaereat ioteita tode sr the PSA cs ano she laouressies Iotiitin paaeion
+  MATCH  : ✗
+
+[43]
+  TARGET : The woman seemed utterly unafraid of the snake which coiled on the floor in a torpor
+  PRED   : The woman seemed utterly unafraid of the snake which coiled on the floor in a torpor
+  MATCH  : ✓
+
+[44]
+  TARGET : Coolest shade
+  PRED   : Coolest shade
+  MATCH  : ✓
+
+[45]
+  TARGET : It is true that we must keep up our national defenses and scientific accomplishments
+  PRED   : It is true that we must keep up our national defenses and scientific accomplishments
+  MATCH  : ✓
+
+[46]
+  TARGET : Prior to World War there was a higher percentage of endogamous marriages than after World War
+  PRED   : Prior to World War there was a higher percentage of endogamous marriages than after World War
+  MATCH  : ✓
+
+[47]
+  TARGET : Its the truth
+  PRED   : Its the truth
+  MATCH  : ✓
+
+[48]
+  TARGET : Platform heading
+  PRED   : Platform heading
+  MATCH  : ✓
+
+[49]
+  TARGET : This state of unawareness may not last much longer
+  PRED   : This state of unawareness may not last much longer
+  MATCH  : ✓
+
+[50]
+  TARGET : Sen Case Aj has received a nice thank you note from a youngster he appointed to the Air Force Academy in Colorado
+  PRED   : Sen Case Aj has received a nice thank you note from a youngster he appointed to the Air Yorce Academi in Colorads
+  MATCH  : ✗
+
+[51]
+  TARGET : Different about the mouth huh
+  PRED   : Different about the mouth huh
+  MATCH  : ✓
+
+[52]
+  TARGET : Goodis voiced his objection before City Councils Finance Committee
+  PRED   : Goodis voiced his objection before City Councils Finance Committee
+  MATCH  : ✓
+
+[53]
+  TARGET : Dr Clark has served as teacher and principal in Oklahoma high schools as teacher and athletic director at Raymondville Texas High School as an instruc
+  PRED   : Dr Clark has served as teacher and principal in Oklahoma high schools as teacher and athletic director at Raymondlilae Senas Himh Scuool as an instruc
+  MATCH  : ✗
+
+[54]
+  TARGET : Dr H V Hilprecht Professor of Assyrian at the University of Pennsylvania dreamed that a Babylonian priest associated with the king Kurigalzu BC escort
+  PRED   : Dr H B Sarhrecht Professor of Assyrian at the University of Pennsylvania dreamed that a Babylonian priest associated aith the ling Durinaloa AC wocort
+  MATCH  : ✗
+
+[55]
+  TARGET : Who is the owner
+  PRED   : Who is the owner
+  MATCH  : ✓
+
+[56]
+  TARGET : These were thought to represent regenerating fibers
+  PRED   : These were thought to represent regenerating fibers
+  MATCH  : ✓
+
+[57]
+  TARGET : I asked an old guy running a fishing station if the boat was Moores
+  PRED   : I asked an old guy running a fishing station if the boat was Moores
+  MATCH  : ✓
+
+[58]
+  TARGET : Trial and error are better placed in the preliminary sketch than in hoping for miracles in the final painting
+  PRED   : Trial and error are better placed in the preliminary sketch than in hoping for miracles in the final painting
+  MATCH  : ✓
+
+[59]
+  TARGET : A massive investigation of the characteristics of inmigrants and prospective outmigrants in RuandaUrundi is being carried on by J J Maquet former Dire
+  PRED   : A massive investigation of the characteristics of inmigrants and prosenceise oftarngngtt an CasnneEreiea an teeee aeeesee to th D S Waduet forder Sire
+  MATCH  : ✗
+
+[60]
+  TARGET : The music becomes ethereal as he calls up a vision of her own sainthood it is she he tells her who can bring the truth to Russia and convert the heret
+  PRED   : The music becomes ethereal as he calls up a vision of her own sainthood it is she he oolis her sno tan teers the theie ta Sonnir aor heneede ahe heone
+  MATCH  : ✗
+
+[61]
+  TARGET : Elios P Anderlini Attilio Beronio Leo M Bianco Frederic Campagnoli Joseph Cervetto Armond J De Martini Grace Duhagon John P Figone John P Figone Jr St
+  PRED   : Elios P Anderlini Attilio Beronio Leo M Bianco Frederic Campagnoli Poseph Cervetto Artond W De Martini Grace Suhadon Tohn P Biggne Aoui T Firghe Cr St
+  MATCH  : ✗
+
+[62]
+  TARGET : The great seal of the United States was obviously inspired by the Christian faith
+  PRED   : The great seal of the United States was obviously inspired by the Christian faith
+  MATCH  : ✓
+
+[63]
+  TARGET : I know another Negro a man very dear to me who says with conviction and with truth The spirit of the South is the spirit of America
+  PRED   : I know another Negro a man very dear to me who says whth congiction and with truth Ehe spilit of the Aonnt tn the shatln of Samttnn
+  MATCH  : ✗
+
+[64]
+  TARGET : In Patchens eyes organized churches are as odious as organized governments and Christian symbols having been taken over by the moneyed classes are now
+  PRED   : In Patchens eyes organized churches are as odious as organibed governments and Christian symbols having eeen taeen oiei by the annered flasses ane now
+  MATCH  : ✗
+
+[65]
+  TARGET : And from the first he faced a difficult task
+  PRED   : And from the first he faced a difficult task
+  MATCH  : ✓
+
+[66]
+  TARGET : What did you think about his mental state
+  PRED   : What did you think about his mental state
+  MATCH  : ✓
+
+[67]
+  TARGET : Once on the water these little visitors seldom leave and this adds to your filtering and vacuuming problems as well as providing a slapping good time 
+  PRED   : Once on the water these little visitors seldom leave and this adds to your filtering and vacuuming proslems as tell as providing a slapaing wloe time 
+  MATCH  : ✗
+
+[68]
+  TARGET : The returns from companies classified as large businesses were set aside and not used because they were not relevant to a study of the opinions and pr
+  PRED   : The returns from companies classified as large businesses were set aside and not used because they were not relevant to a studr of the ofdnirns and pr
+  MATCH  : ✗
+
+[69]
+  TARGET : It consists of a series of pipes and a pressuremeasuring chamber which record the rise and fall of the water surface
+  PRED   : It consists of a series of pipes and a pressuremeasuring chamber which record the rise and fall of the water sureace
+  MATCH  : ✗
+
+[70]
+  TARGET : He said lapsing into the profanity he often used when away from his parents and especially when he was with Charles
+  PRED   : He said lapsing into the profanity he often used when away from his parents and especially when he was with Charnes
+  MATCH  : ✗
+
+[71]
+  TARGET : This second chain bridge was feet long had two thirtyfoot towers and a draw and a double roadway
+  PRED   : This second chain bridge was feet long had two thirtyfoot towers and a draw and a dourle roadrae
+  MATCH  : ✗
+
+[72]
+  TARGET : One more and Im coming out there
+  PRED   : One more and Im coming out there
+  MATCH  : ✓
+
+[73]
+  TARGET : Too light a feed particularly with metal or other hard material causes overheating of the tool and burning of the cutting edge
+  PRED   : Too light a feed particularly with metal or other hard material causes overveating of the tool and burning of the cutting edue
+  MATCH  : ✗
+
+[74]
+  TARGET : One might digress at this point and speculate that if it is wise to create special sections for special status then why not a special section for wome
+  PRED   : One might digress at this point and speculate that if it is wise to create special sections for special status then who not a soecirl seation for home
+  MATCH  : ✗
+
+[75]
+  TARGET : We now have to think not only of our national security but also of the future generations who will suffer from any tests we might undertake
+  PRED   : We now have to think not only of our oational security but also of the future tenerations who will snfrer hrom and teats we wimht ineertede
+  MATCH  : ✗
+
+[76]
+  TARGET : The important people to humanity are not the Khrushchevs and the Castros but the Schweitzers and the Dooleys and the others like them whose names we w
+  PRED   : The important people to humanity are not the Khrushchevs and the Castros but the Schyeitzers and the Dooleys and the others lite them whose namei oe w
+  MATCH  : ✗
+
+[77]
+  TARGET : The neighborhood high schools are not strictly speaking comprehensive schools because some of the boys and girls may be attending a vocational or tech
+  PRED   : The neighborhood high schools are not strictly speaking comprehensice iiprals befarsa oone or the boas and girla mac be attending a volational or tuct
+  MATCH  : ✗
+
+[78]
+  TARGET : Technically it was fascinating aurally spellbinding and dramatically quite realistic
+  PRED   : Technically it was fascinating aurally spellbinding and pramaticntie aotte ieaoredlt
+  MATCH  : ✗
+
+[79]
+  TARGET : The secretary sighed with relief and then the telephone clicked in Rectors hand
+  PRED   : The secretary sighed with relief and then the telephone clicked in Rectors hand
+  MATCH  : ✓
+
+[80]
+  TARGET : The main bunch is outside but there are some over there inside the wall
+  PRED   : The main bunch is outside but there are some over there inside the wall
+  MATCH  : ✓
+
+[81]
+  TARGET : They were increasingly looked upon as a means of establishing the new rural communes as the focus of a new constructive national effort
+  PRED   : They were increasingly looked upon as a means of establishing the new rural communes as the focus of a new oonsermetive cational bulort
+  MATCH  : ✗
+
+[82]
+  TARGET : Perhaps there is more truth than we are wont to admit in the conviction of that ornament of Tarheelia Robert Ruarks grandfather who was persuaded that
+  PRED   : Perhaps there is more truth than we are wont to admit in the conviction of that ornauent of Tarbeelia Rotert Riaroi grandfather who trs pelsuaoed that
+  MATCH  : ✗
+
+[83]
+  TARGET : What Sam Rayburns life proves to us all is the magnificent lesson in political science that one can devotedly and with absolute dedication represent t
+  PRED   : What Sam Rayburns life proves to us all is the magnificent lesson in political science that one can delotedly and gith absulute dedication represedt t
+  MATCH  : ✗
+
+[84]
+  TARGET : Below is a specific guide keyed to the calendar
+  PRED   : Below is a specific guide keyed to the calendar
+  MATCH  : ✓
+
+[85]
+  TARGET : I havent had any luck since I was a baby
+  PRED   : I havent had any luck since I was a rask
+  MATCH  : ✗
+
+[86]
+  TARGET : The thing about Eugene is that hes very proud
+  PRED   : The thing about Eugene is that hes very proud
+  MATCH  : ✓
+
+[87]
+  TARGET : The mans voice was a sweet patient whisper
+  PRED   : The mans voice was a sweet patient whisper
+  MATCH  : ✓
+
+[88]
+  TARGET : In upper teen Jewish life the noncollege group tends to have a sense of marginality
+  PRED   : In upper teen Jewish life the noncollege group tends to have a sense of marginality
+  MATCH  : ✓
+
+[89]
+  TARGET : Another problem in the area of federalstate relationships is this what constitutes reversible error in a state decision
+  PRED   : Another problem in the area of federalstate relationships is this what constitutes reversinge errot in a state iecision
+  MATCH  : ✗
+
+[90]
+  TARGET : Gilborn put on his coat again
+  PRED   : Gilborn put on his coat again
+  MATCH  : ✓
+
+[91]
+  TARGET : Without these massive trucks highways would still be just an idea of the future
+  PRED   : Without these massive trucks highways would still be pust an idea of the future
+  MATCH  : ✗
+
+[92]
+  TARGET : The enormity of what Conrad had told him made it impossible for Gilborn to accept with any degree of realism the actuality of it
+  PRED   : The enormity of what Conrad had told him made it impossible for Gilborn to accept with and deuree of fealism the aoouality of it
+  MATCH  : ✗
+
+[93]
+  TARGET : It contracts with outside repair garages for much of the latter work
+  PRED   : It contracts with outside repair garages for much of the latter work
+  MATCH  : ✓
+
+[94]
+  TARGET : But come the next session of Congress State can expect only that its summer guest will bite its hand when it goes to the Capitol asking money for dipl
+  PRED   : But come the next session of Congress State can expect only that its summer guest will bite its hand when it bolr to the Ceattou asting tonei for iiel
+  MATCH  : ✗
+
+[95]
+  TARGET : Graft in the construction of highways and other public works has brought on state and Federal investigations
+  PRED   : Graft in the construction of highways and other public works has brought on state and Gederal investibations
+  MATCH  : ✗
+
+[96]
+  TARGET : Why not
+  PRED   : Why not
+  MATCH  : ✓
+
+[97]
+  TARGET : At the same instant he grabbed the loose writhing hose with his other hand and bit down on the hard rubber mouthpiece
+  PRED   : At the same instant he grabbed the loose writhing hose with his other hand and bit down on the hard fenfer toutheiaae
+  MATCH  : ✗
+
+[98]
+  TARGET : Really he said to himself nobody kills a man just as a favor
+  PRED   : Really he said to himself nobody kills a man just as a favor
+  MATCH  : ✓
+
+[99]
+  TARGET : a trial balloon to test the aesthetic climate of the times
+  PRED   : a trial balloon to test the aesthetic climate of the times
+  MATCH  : ✓
+
+[100]
+  TARGET : The lay leadership of the church may be invited to speak on the various phases of church life service opportunities the church school missions mens wo
+  PRED   : The lay leadership of the church may be invited to speak on the various phases of church life seroice oeportunities the churat scrool eissions fens ho
+  MATCH  : ✗
+

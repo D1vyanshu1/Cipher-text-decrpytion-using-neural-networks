@@ -1,0 +1,82 @@
+{
+  "cipher_01": {
+    "lstm_only": {
+      "char_accuracy": 71.4082,
+      "word_accuracy": 45.6332,
+      "levenshtein_distance": 39.3,
+      "bleu": 0.1555,
+      "rouge1": 0.5072,
+      "rouge2": 0.2457,
+      "rougeL": 0.5072
+    },
+    "lstm_bilstm": {
+      "char_accuracy": 61.533,
+      "word_accuracy": 51.7467,
+      "levenshtein_distance": 46.2,
+      "bleu": 0.3194,
+      "rouge1": 0.5906,
+      "rouge2": 0.4275,
+      "rougeL": 0.589
+    }
+  },
+  "cipher_02": {
+    "lstm_only": {
+      "char_accuracy": 63.5651,
+      "word_accuracy": 30.786,
+      "levenshtein_distance": 50.45,
+      "bleu": 0.073,
+      "rouge1": 0.3595,
+      "rouge2": 0.1061,
+      "rougeL": 0.3595
+    },
+    "lstm_bilstm": {
+      "char_accuracy": 51.5152,
+      "word_accuracy": 41.4847,
+      "levenshtein_distance": 58.75,
+      "bleu": 0.1638,
+      "rouge1": 0.4747,
+      "rouge2": 0.2816,
+      "rougeL": 0.4734
+    }
+  },
+  "cipher_03": {
+    "lstm_only": {
+      "char_accuracy": 57.4332,
+      "word_accuracy": 25.1092,
+      "levenshtein_distance": 58.55,
+      "bleu": 0.0534,
+      "rouge1": 0.298,
+      "rouge2": 0.0739,
+      "rougeL": 0.2963
+    },
+    "lstm_bilstm": {
+      "char_accuracy": 44.7969,
+      "word_accuracy": 33.6245,
+      "levenshtein_distance": 67.9,
+      "bleu": 0.0882,
+      "rouge1": 0.3972,
+      "rouge2": 0.1834,
+      "rougeL": 0.3949
+    }
+  },
+  "cipher_04": {
+    "lstm_only": {
+      "char_accuracy": 52.3708,
+      "word_accuracy": 19.869,
+      "levenshtein_distance": 65.1,
+      "bleu": 0.037,
+      "rouge1": 0.2506,
+      "rouge2": 0.0501,
+      "rougeL": 0.2506
+    },
+    "lstm_bilstm": {
+      "char_accuracy": 39.8649,
+      "word_accuracy": 28.6026,
+      "levenshtein_distance": 76.2,
+      "bleu": 0.0958,
+      "rouge1": 0.3342,
+      "rouge2": 0.172,
+      "rougeL": 0.3301
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "os":  "Linux-6.17.0-19-generic-x86_64-with-glibc2.39",
+  "python":  "CPython 3.14.3",
+  "startedAt":  "2026-03-30T17:38:49.629900Z",
+  "args":  [
+    "task2_ssm",
+    "--mode",
+    "train"
+  ],
+  "program":  "/home/divyanshu-jain/Assignments/Sem2/NLP/Assignment-3/check final/assignment3-D1vyanshu1/main.py",
+  "codePath":  "main.py",
+  "codePathLocal":  "main.py",
+  "git":  {
+    "remote":  "git@github.com:NLPMS/assignment3-D1vyanshu1.git",
+    "commit":  "c156379f3a18fa37eed3e09436a4e6bf6086b236"
+  },
+  "email":  "divyanshujain888@gmail.com",
+  "root":  "/home/divyanshu-jain/Assignments/Sem2/NLP/Assignment-3/check final/assignment3-D1vyanshu1",
+  "host":  "Divyanshu",
+  "executable":  "/home/divyanshu-jain/Assignments/Sem2/NLP/Assignment-3/check final/assignment3-D1vyanshu1/.venv/bin/python3",
+  "cpu_count":  14,
+  "cpu_count_logical":  18,
+  "disk":  {
+    "/":  {
+      "total":  "368766496768",
+      "used":  "104043503616"
+    }
+  },
+  "memory":  {
+    "total":  "16162906112"
+  },
+  "writerId":  "deoo3a5pvkimj2wicxj5pqoj0a7tpzo7"
+}

@@ -1,0 +1,18 @@
+[project]
+name = "boilerplate"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "huggingface-hub>=1.5.0",
+    "matplotlib>=3.10.8",
+    "nltk>=3.9.2",
+    "numpy>=2.4.2",
+    "python-levenshtein>=0.27.1",
+    "pyyaml>=6.0.3",
+    "rouge-score>=0.1.2",
+    "tqdm>=4.67.3",
+    "wandb>=0.25.0",
+]

@@ -1,0 +1,41 @@
+# config/task1/rnn.yaml
+data:
+  plain_path  : "data/plain.txt"
+  cipher_path : "data/cipher_00.txt"
+  vocab_dir   : "config/vocabs"
+  splits_path : "config/splits.json"
+  max_len     : 150
+
+model:
+  model_type        : "rnn"
+  cipher_vocab_size : 103
+  plain_vocab_size  : 55
+  embedding_dim     : 256     # increased from 128
+  hidden_dim        : 512     # increased from 256
+  num_layers        : 3       # increased from 2
+  dropout           : 0.3
+
+training:
+  batch_size    : 64
+  epochs        : 40          # increased from 20
+  learning_rate : 0.001
+  clip_grad     : 1.0
+  seed          : 42
+  debug_samples : null
+
+checkpointing:
+  save_dir : "outputs/checkpoints/task1/rnn"
+
+wandb:
+  project  : "INLP-A3"
+  run_name : "task1-rnn-v2"
+  log_every: 100
+
+huggingface:
+  repo_id        : "D1vyanshu1/inlp-a3-rnn"
+  model_filename : "best_model_rnn.pt"
+
+output:
+  results_dir  : "outputs/results"
+  plots_dir    : "outputs/plots"
+  results_file : "task1_rnn.txt"

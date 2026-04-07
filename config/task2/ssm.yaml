@@ -1,0 +1,38 @@
+data:
+  plain_path      : "data/plain.txt"
+  vocab_save_path : "config/vocabs/word_vocab_v5.json"
+  seq_len         : 64       # sliding window length
+  stride          : 64       # non-overlapping — eliminates redundancy
+  min_freq        : 5        # minimum word frequency for vocab
+  train_frac      : 0.80
+  val_frac        : 0.10     # remaining 0.10 goes to test
+
+model:
+  d_model    : 256           # increased from 128
+  d_state    : 64
+  num_layers : 4
+  dropout    : 0.2
+
+training:
+  batch_size    : 128
+  learning_rate : 0.0005
+  epochs        : 30
+  clip_grad     : 1.0
+  patience      : 5          # early stopping patience
+
+checkpointing:
+  save_dir : "outputs/checkpoints/task2/ssm"
+
+wandb:
+  project  : "INLP-A3"
+  run_name : "task2-ssm-v5"
+  log_every: 100
+
+huggingface:
+  repo_id        : "D1vyanshu1/inlp-a3-ssm"
+  model_filename : "best_model_ssm.pt"
+
+output:
+  results_dir  : "outputs/results"
+  plots_dir    : "outputs/plots"
+  results_file : "task2_ssm_v5.txt"
